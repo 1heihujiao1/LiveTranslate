@@ -1,19 +1,19 @@
 {
     "schema":  1,
     "channel":  "cpu",
-    "tag":  "v1.1.0-cpu",
-    "version":  "1.1.0",
+    "tag":  "v1.2.0-cpu",
+    "version":  "1.2.0",
     "status":  "published",
-    "publishedAt":  "2026-12-21T03:46:25Z",
-    "primaryAsset":  "LiveTranslate-CPU-1.1.0-setup.exe",
+    "publishedAt":  "2026-12-21T08:20:55Z",
+    "primaryAsset":  "LiveTranslate-CPU-1.2.0-setup.exe",
     "assets":  [
                    {
                        "role":  "installer",
                        "primary":  true,
-                       "name":  "LiveTranslate-CPU-1.1.0-setup.exe",
-                       "bytes":  269874213,
-                       "sha256":  "8C3739103C78AB2737CEB4C2E8CCDCCAEFAB387B81D2435EA55F4E930F9EACAB"
+                       "name":  "LiveTranslate-CPU-1.2.0-setup.exe",
+                       "bytes":  269947021,
+                       "sha256":  "D202C0580A6B7F4F484704B195AB1193262097E4722CC1FAFE292132304D451C"
                    }
                ],
-    "note":  "客户端只认schema/channel/tag/version等字段，忽略任何清单内下载地址与hash；资产SHA仅作人工核对。"
+    "note":  "客户端只认schema/channel/tag/version等字段，忽略任何清单内下载地址与hash；资产SHA仅作人工核对。资产只列公开安装器，不列内部便携载荷、增强包或模型分卷。"
 }
