@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "channel": "cpu",
-  "tag": "v1.3.8-cpu",
-  "version": "1.3.8",
+  "tag": "v1.3.9-cpu",
+  "version": "1.3.9",
   "status": "published",
-  "publishedAt": "2026-12-24T14:54:05Z",
-  "primaryAsset": "LiveTranslate-CPU-1.3.8-setup.exe",
+  "publishedAt": "2026-12-25T03:17:42Z",
+  "primaryAsset": "LiveTranslate-CPU-1.3.9-setup.exe",
   "assets": [
     {
       "role": "installer",
       "primary": true,
-      "name": "LiveTranslate-CPU-1.3.8-setup.exe",
-      "bytes": 273085825,
-      "sha256": "D91FF77689D366232C802B63A52145CB4232196E69B6754AF1D264B04B747503"
+      "name": "LiveTranslate-CPU-1.3.9-setup.exe",
+      "bytes": 273135214,
+      "sha256": "05514C562768D014CDD1129E68512B78DA8CA81FB000B6D7AD029FB99FA97BBD"
     },
     {
       "role": "portable",
       "primary": false,
-      "name": "LiveTranslate-1.3.8-portable.zip",
-      "bytes": 345757516,
-      "sha256": "30EB69872D2D57AFA979A95F3958BB7BDA27815499DFEC5F7E31B7889DBFA9D8"
+      "name": "LiveTranslate-1.3.9-portable.zip",
+      "bytes": 345782668,
+      "sha256": "41F33D4D0803111C7CC7A3CF7D3C506B6204FDF08137AF10E8EDF29BA3C94C50"
     }
   ],
-  "note": "已正式发布 v1.3.8-cpu。真机 1.3.7→1.3.8 覆盖安装已收到回执：exit 0，安装目录 exe 3142…1220 / 版本 1.3.8 / README 10,352 B 8987…C57；安装版主窗启动、引擎就绪预热 44 ms。1.3.8 空环境全新安装未验；已有用户数据保留本轮未实测（升级前测试环境为空），安装版自动输入/整段窗翻译未重跑。便携 zip 为冻结 r3 原件，只改公开文件名，字节和哈希未变；其包内旧 README 作为已披露既有文案债留档。"
+  "note": "已正式发布 v1.3.9-cpu。主输入页和整段窗的手动输入统一为 5000 字符，超额明确拒绝且保留草稿，5000 字内分块翻译后按原序完整拼回。模拟机最终包真实界面实测：5000 字符含尾标长文一轮约 16.08 秒并译到末块，短句正常；两入口的计数、超限拒绝和短译均通过。随包首批 95 条英译中专名/节日译后校正已生效，真实句子里 War Thunder→战争雷霆、Happy Holidays→节日快乐。真实宿主从 1.3.8 静默升级 exit 0 / 43 秒，原有 78 个用户数据文件逐字节保留；新版首帧 881 ms、预热 20 ms 就绪。7B 长文路径未做真机验证；术语表非穷尽，翻译模型本身的质量限制仍在；本轮未验空盘全新安装、卸载和代码签名。"
 }
